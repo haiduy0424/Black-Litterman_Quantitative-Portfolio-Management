@@ -99,4 +99,4 @@ Evaluate both funds against the DJIA, and the Active Fund also against the S&P 5
 
 ## 6. Disclaimer
 
-This project is intended for educational purposes only. Both funds are simulated, and no real money was invested.
+This project is intended for educational purposes only.
